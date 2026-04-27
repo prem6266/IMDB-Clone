@@ -1,70 +1,111 @@
-# Getting Started with Create React App
+# 🎬 IMDB Clone — Movie Database App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A fully responsive IMDB-inspired movie database web app built with React — featuring real-time movie search, details, ratings, and trending movies using TMDB API.
 
-## Available Scripts
+🔗 **Live Demo:** https://imdb-clone-ruby-mu.vercel.app  
+📁 **GitHub:** https://github.com/prem6266/IMDB-Clone
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🏷️ Badges
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![TMDB API](https://img.shields.io/badge/TMDB_API-01B4E4?style=for-the-badge&logo=themoviedatabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## ✨ Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- 🎥 Browse trending & popular movies
+- 🔍 Search movies by title in real-time
+- ⭐ View movie ratings, release date & overview
+- 🎭 Movie details page with full information
+- 📱 Fully responsive on all devices
+- 🌙 Clean dark-themed UI inspired by IMDB
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Category | Technology |
+|---|---|
+| ⚛️ Framework | React (Create React App) |
+| 🌐 Language | JavaScript |
+| 🎨 Styling | CSS3 |
+| 🎬 API | TMDB (The Movie Database) API |
+| 🔄 Data Fetching | Fetch API / Axios |
+| 🚀 Deployment | Vercel |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 💡 What I Learned
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- 🌐 **REST API Integration** — Fetching and displaying real movie data from TMDB API
+- ⚛️ **React Hooks** — Using useState & useEffect for data fetching and state management
+- 🔍 **Search Functionality** — Implementing real-time search with API calls
+- 🧩 **Component Architecture** — Breaking UI into clean, reusable components
+- 🎨 **CSS Styling** — Building a professional movie-themed UI from scratch
+- 📱 **Responsive Design** — Making the app work across all screen sizes
+- 🚀 **Vercel Deployment** — Deploying a React app to production
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🧭 My Approach
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+1️⃣ Studied IMDB's UI and planned the component structure  
+2️⃣ Set up React app with Create React App  
+3️⃣ Integrated TMDB API to fetch real movie data  
+4️⃣ Built components — Navbar, Movie Card, Search Bar, Movie Detail  
+5️⃣ Implemented real-time search with API calls  
+6️⃣ Styled the UI to match IMDB's look and feel  
+7️⃣ Made the design fully responsive  
+8️⃣ Deployed on Vercel & made it live ✅  
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🚀 Getting Started
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+git clone https://github.com/prem6266/IMDB-Clone.git
+cd IMDB-Clone
+npm install
+```
 
-### Code Splitting
+Create a `.env` file in root directory:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```env
+REACT_APP_TMDB_API_KEY=your_tmdb_api_key_here
+```
 
-### Analyzing the Bundle Size
+Then run:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm start
+```
 
-### Making a Progressive Web App
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 📂 Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```
+/src
+  /components  → Navbar, MovieCard, SearchBar, MovieDetail
+  /pages       → Home, MovieInfo pages
+  /assets      → Images & icons
+  App.js       → Main app component
+  index.js     → Entry point
+```
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 👨‍💻 Author
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Prem Kumar Joshi**  
+[![GitHub](https://img.shields.io/badge/GitHub-prem6266-181717?style=flat&logo=github&logoColor=white)](https://github.com/prem6266)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/prem-kumar-joshi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=flat&logo=vercel&logoColor=white)](https://portfolio-two-green-78.vercel.app)
